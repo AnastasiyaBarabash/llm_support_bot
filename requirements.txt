@@ -1,0 +1,8 @@
+python-telegram-bot==21.3
+gigachat==0.1.15
+chromadb==0.5.3
+sentence-transformers==3.0.1
+python-dotenv==1.0.1
+regex==2024.5.15
+aiofiles==23.2.1
+hf-xet==1.5.0
